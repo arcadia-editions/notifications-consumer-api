@@ -8,6 +8,10 @@
 AsyncAPI-first service repository for the Arcadia Editions notification
 contracts.
 
+The latest release is [`release/service-all/v0.3.0`](https://github.com/arcadia-editions/notifications-consumer-api/tree/release/service-all/v0.3.0); the microservice was built from [`release/service-all/v0.2.0`](https://github.com/arcadia-editions/notifications-consumer-api/tree/release/service-all/v0.2.0).
+
+It takes part in the [Place Order flow](https://github.com/arcadia-editions/orders-domain/blob/main/business-flows/place-order-flow.zfl) of [orders-domain](https://github.com/arcadia-editions/orders-domain).
+
 ## Contents
 
 - [SUMMARY.md](./SUMMARY.md): bounded context description, scope, and main domain elements
